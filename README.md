@@ -1,5 +1,3 @@
-stead, it starts with a clean, aesthetic Developer Introduction.
-
 <h1 align="center">Hey, I'm Tarikul </h1>
 
 <h3 align="center"> Developer | Hacker | Programmer | Cyber | Tool</h3>
