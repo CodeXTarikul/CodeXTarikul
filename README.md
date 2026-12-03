@@ -1,45 +1,12 @@
-# ⌘ CODEXTARIKUL
+## 🔗 About Me :
 
-\<p align="center">   \<img src="YOUR_BANNER_URL" width="100%" /> \</p>
+- Discord Bot Developer & Programmer
+- I mainly work with Python, Nodejs & React.
+- I build Discord bots, dashboards and developer tools.
+- I work with MongoDB, PostgreSQL and SQLite.
+- Always experimenting with new technologies and projects.
+- I enjoy building things, learning and improving my skills.
 
-\<h2 align="center">Hey, I'm Tarikul 👋\</h2>
+## 💻 Tech Stack:
 
-\<p align="center">   \<b>Developer • Creator • Programmer\</b> \</p>
-
-\<p align="center">   \<i>"Building ideas into reality, one line of code at a time."\</i> \</p>
-
----
-
-## 🔗 About Me
-
-- 💻 Discord Bot Developer
-- 🐍 Interested in Python Development
-- ⚡ Exploring JavaScript and Web Development
-- 🚀 Building creative digital projects
-- 🌙 Always learning, always creating.
-
-## 🛠️ Tech Stack
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode,nodejs](https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode,nodejs)" />
-\</p>
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=CodeXTarikul&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=CodeXTarikul\&show_icons=true\&theme=github_dark\&hide_border=true)" width="100%" /> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=CodeXTarikul&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=CodeXTarikul\&layout=compact\&theme=github_dark\&hide_border=true)" /> \</p>
-
-## 🌐 Connect With Me
-
-\<p align="left">
-&#x20; \<a href="[https://github.com/CodeXTarikul](https://github.com/CodeXTarikul)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
-
----
-
-\<p align="center">
-&#x20; \<i>Thanks for visiting my profile. ✦\</i>
-\</p>
+\<p align="left">   \<img src="[https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JAVASCRIPT-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/JAVASCRIPT-323330?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)" />   \<img src="[https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/REACT_NATIVE-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/REACT_NATIVE-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />   \<img src="[https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />   \<br/>   \<img src="[https://img.shields.io/badge/NODE.JS-43853D?style=for-the-badge&logo=node.js&logoColor=white](https://img.shields.io/badge/NODE.JS-43853D?style=for-the-badge\&logo=node.js\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/BUN-000000?style=for-the-badge&logo=bun&logoColor=white](https://img.shields.io/badge/BUN-000000?style=for-the-badge\&logo=bun\&logoColor=white)" />   \<br/>\<br/>   \<img src="[https://img.shields.io/badge/SQLITE-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLITE-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/POSTGRES-316192?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/POSTGRES-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/REDIS-DC382D?style=for-the-badge&logo=redis&logoColor=white](https://img.shields.io/badge/REDIS-DC382D?style=for-the-badge\&logo=redis\&logoColor=white)" />   \<br/>\<br/>   \<img src="[https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge\&logo=npm\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PNPM-F69220?style=for-the-badge&logo=pnpm&logoColor=white](https://img.shields.io/badge/PNPM-F69220?style=for-the-badge\&logo=pnpm\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/GIT-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CANVA-00C4CC?style=for-the-badge&logo=canva&logoColor=white](https://img.shields.io/badge/CANVA-00C4CC?style=for-the-badge\&logo=canva\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white](https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge\&logo=figma\&logoColor=white)" /> \</p>
