@@ -1,8 +1,8 @@
 stead, it starts with a clean, aesthetic Developer Introduction.
 
-<h1 align="center">Hey, I'm Tarikul 👋</h1>
+<h1 align="center">Hey, I'm Tarikul </h1>
 
-<h3 align="center">💻 Developer | Programmer | Tech Enthusiast</h3>
+<h3 align="center"> Developer | Hacker | Programmer | Cyber | Tool</h3>
 
 <p align="center">
   Building projects, exploring technologies, and turning ideas into reality.
