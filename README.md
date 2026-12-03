@@ -1,3 +1,17 @@
+stead, it starts with a clean, aesthetic Developer Introduction.
+
+<h1 align="center">Hey, I'm Tarikul 👋</h1>
+
+<h3 align="center">💻 Developer | Programmer | Tech Enthusiast</h3>
+
+<p align="center">
+  Building projects, exploring technologies, and turning ideas into reality.
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=CodeXTarikul&label=PROFILE+VIEWS&color=red&style=flat-square" />
+</p>
+
 ## 🔗 About Me :
 
 - Discord Bot Developer & Programmer
